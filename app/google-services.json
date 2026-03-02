@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "965973782128",
+    "firebase_url": "https://hospital-management-fded2-default-rtdb.firebaseio.com",
+    "project_id": "hospital-management-fded2",
+    "storage_bucket": "hospital-management-fded2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965973782128:android:dd2199eb01404eb4d54eb5",
+        "android_client_info": {
+          "package_name": "com.example.hospitalmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5gSDXeQ4IF5sgI1WU2IY7FIOtte3UHCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
